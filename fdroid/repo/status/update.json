@@ -1,0 +1,49 @@
+{
+  "/etc/issue.net": "Debian GNU/Linux forky/sid",
+  "antiFeatures": {
+    "GooglePlay": {
+      "apps": [
+        "eu.kanade.tachiyomi.nightlyYokai",
+        "eu.kanade.tachiyomi.yokai"
+      ]
+    },
+    "NonFreeNet": {
+      "apps": [
+        "eu.kanade.tachiyomi.nightlyYokai",
+        "eu.kanade.tachiyomi.yokai"
+      ]
+    }
+  },
+  "apksigner": "/usr/bin/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/usr/bin/fdroid update",
+    "--pretty",
+    "--use-date-from-apk"
+  ],
+  "disabled": [],
+  "endTimestamp": 1797026255197,
+  "failedBuilds": {},
+  "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
+  "keytool": "/usr/lib/jvm/default-java/bin/keytool",
+  "needsUpdate": [],
+  "noPackages": [
+    "eu.kanade.tachiyomi.nightlyYokai",
+    "eu.kanade.tachiyomi.yokai"
+  ],
+  "noUpdateCheck": [
+    "eu.kanade.tachiyomi.nightlyYokai",
+    "eu.kanade.tachiyomi.yokai"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1797026248392,
+    "index.make repo": 1797026252955,
+    "prepare_apps repo": 1797026252951,
+    "process_apks": 1797026248392,
+    "read_added_date_from_all_apks": 1797026252950,
+    "remove_apks": 1797026252949,
+    "scan_repo_files": 1797026252949
+  },
+  "startTimestamp": 1797026248000,
+  "subcommand": "update"
+}
